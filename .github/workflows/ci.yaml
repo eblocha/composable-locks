@@ -9,8 +9,8 @@ jobs:
     steps:
       # v7.0.1
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-      # v6.0.10
-      - uses: pnpm/setup@84cb39b217b10273981911c288cd62326dc7c6d2
+      # v3.2.0
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1
       - run: pnpm fmt:check
       - run: pnpm lint
       - run: pnpm test --coverage
