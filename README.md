@@ -172,8 +172,9 @@ The keyed mutex will accept any key type that is allowed in plain objects: `stri
 When locking files, you may want to resolve the path to the file, to prevent relative paths from double-locking a file. You can pass a resolver function to the mutex:
 
 ```ts
-import { KeyedMutex, Mutex } from "composable-locks";
 import * as path from "path";
+
+import { KeyedMutex, Mutex } from "composable-locks";
 
 const lock = new KeyedMutex(
   () => new Mutex(),
